@@ -48,6 +48,6 @@
 
 ### Контакты
 
-- Telegram: @globeName
+- Telegram: [@globeName]
 - Email: job.track@mail.ru
-- HH / LinkedIn: (https://hh.ru/resume/1a017cb8ff101569d20039ed1f4459587a7163)
+- HH / LinkedIn: [link](https://hh.ru/resume/1a017cb8ff101569d20039ed1f4459587a7163)
