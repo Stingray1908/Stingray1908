@@ -16,7 +16,7 @@
 - **Интеграции:** REST, Apache Kafka
 - **Тестирование:** JUnit, Mockito, MockMvc
 - **Инфраструктура:** Docker, Docker Compose
-- **Инструменты:** Git, GitHub, Maven/Gradle, Postman, IntelliJ IDEA
+- **Инструменты:** Git, GitHub, Maven, Postman, IntelliJ IDEA
 
 ---
 
