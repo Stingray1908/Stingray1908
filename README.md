@@ -13,7 +13,7 @@
 - **Языки:** Java
 - **Фреймворки:** Spring Boot, Spring Web, Spring Data JPA, Spring Cloud
 - **Базы данных:** PostgreSQL, H2
-- **Интеграции:** REST, Apache Kafka
+- **Интеграции:** REST, gRPC, Apache Kafka
 - **Тестирование:** JUnit, Mockito, MockMvc
 - **Инфраструктура:** Docker, Docker Compose
 - **Инструменты:** Git, GitHub, Maven, Postman, IntelliJ IDEA
